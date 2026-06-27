@@ -1,0 +1,17 @@
+{
+  "name": "@agstack/notification-webhook-playground",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "start": "npx tsx index.ts"
+  },
+  "dependencies": {
+    "@agstack/plugin-sdk": "file:../../agstack-plugin-sdk",
+    "@agstack/logger": "file:../../agstack-logger",
+    "@agstack/notification-webhook": "file:.."
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}

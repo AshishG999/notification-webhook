@@ -1,0 +1,71 @@
+{
+  "name": "@agstack/notification-webhook",
+  "version": "0.1.0",
+  "description": "Enterprise-grade webhook notification plugin for AGStack — filter, rate-limit, retry, format, and deliver notifications asynchronously",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "agstack",
+    "notification",
+    "webhook",
+    "plugin",
+    "observability",
+    "alerting",
+    "slack",
+    "discord",
+    "teams"
+  ],
+  "author": "AGStack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AshishG999/notification-webhook.git"
+  },
+  "homepage": "https://github.com/AshishG999/notification-webhook#readme",
+  "bugs": {
+    "url": "https://github.com/AshishG999/notification-webhook/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@agstack/plugin-sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "eslint": "^9.0.0",
+    "rimraf": "^5.0.10",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
